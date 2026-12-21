@@ -13,10 +13,10 @@ The Cimetidine-Metformin interaction was evaluated using 3 clinical DDI studies 
 
 | DataID | Transporter | Perpetrator / victim     | Study design                                                                                                                                              | Comment | Clinical study                      |
 |---:|:---|:--------|:----------------------------------------------|:---|:------|
-|  17006|  MATE1/OCT | Cimetidine/Metformin | Cimetidine: **400** mg po, tablet, qid Metformin: **10** mg po, solution, <sup>a</sup>   | 1 h dose gap      | [Boehringer 2018](#references)        |
-|  17007 | MATE1/OCT | Cimetidine/Metformin | Cimetidine: **400** mg po, tablet, qid Metformin: **250** mg po, tablet, qd, fed    |    0 h dose gap     | [Somogyi](#references)        |
-|   17008 | MATE1/OCT   | Cimetidine/Metformin| Cimetidine: **400** mg po, tablet, qid Metformin: **500** mg po, solution  |1h dose gap         | [Boehringer 2018](#references)       |
-|  17009 | MATE1/OCT   | Cimetidine/Metformin | Cimetidine: **400** mg po, -, bid Metformin: **10** mg po single dose |   2 h dose gap     | [Wang 2008](#references)        |
+|  18006|  MATE1/OCT | Cimetidine/Metformin | Cimetidine: **400** mg po, tablet, qid Metformin: **10** mg po, solution, <sup>a</sup>   | 1 h dose gap      | [Boehringer 2018](#references)        |
+|  18007 | MATE1/OCT | Cimetidine/Metformin | Cimetidine: **400** mg po, tablet, qid Metformin: **250** mg po, tablet, qd, fed    |    0 h dose gap     | [Somogyi](#references)        |
+|   18008 | MATE1/OCT   | Cimetidine/Metformin| Cimetidine: **400** mg po, tablet, qid Metformin: **500** mg po, solution  |1h dose gap         | [Boehringer 2018](#references)       |
+|  18009 | MATE1/OCT   | Cimetidine/Metformin | Cimetidine: **400** mg po, -, bid Metformin: **10** mg po single dose |   2 h dose gap     | [Wang 2008](#references)        |
 
 **po**: oral
 **qid**: four times daily
