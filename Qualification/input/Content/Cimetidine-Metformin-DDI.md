@@ -2,6 +2,12 @@ The release of the snapshot containing the respective simulations can be found h
 
 The Cimetidine and metformin DDI was initially  developed and published by [Hanke 2020](#5-references) and adjusted later on to PK-Sim V11 by re-optimizing OCT2 kcat. The DDI was characterized by competitive inhibition of OCT1, OCT2 and MATE1. 
 
+The DDI was then updated to PK-Sim 12 using the updated metformin model, which is an update of the metformin model presented by [Hanke 2020](#5-references). The updated metformin model features the following changes to prevent drug accumulation in tissues and allow a better prediction of terminal elimination t1/2:
+
+- Partition coefficient calculation and cellular permeability calculation methods.
+- Updated permeabilities used for mucosa, liver, kidney, and brain (P (intracellular -> interstitial)).
+- The solubility in the distal colon and rectum was set to 0 mg/l to minimize absorption in the large intestine without causing accumulation of the drug inside the intracellular space of the mucosa.
+
 The Cimetidine-Metformin interaction was evaluated using 3 clinical DDI studies including 4 clinical DDI scenarios  ([Boehringer 2018](#references), [Somogyi 1987](#references), [Wang 2008](#references)).
 
 
