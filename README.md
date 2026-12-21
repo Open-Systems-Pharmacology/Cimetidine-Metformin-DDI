@@ -4,8 +4,13 @@ Modeling of published clinical Cimetidine-Metformin-DDI studies for model evalua
 ### Repository files
 Within this repository, we share a PK-Sim snapshot file containing simulations of all published clinical studies used to evaluate the predictive performance of our models regarding the Cimetidine-Metformin-DDI, including the respective observed data. For further details and documentation please refer to [[1](#reference)].
 
+The reference model repositories can be found here:
+
+- [Metformin OSP PBPK model](https://github.com/Open-Systems-Pharmacology/Metformin-Model)
+- [Cimetidine OSP PBPK model](https://github.com/Open-Systems-Pharmacology/Cimetidine-Model)
+
 ### Version information
-PK-Sim Version V11.
+PK-Sim Version V12.
 
 ### License
 The model is distributed under the [GPLv2 License](https://github.com/Open-Systems-Pharmacology/Suite/blob/develop/LICENSE). 
